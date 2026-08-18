@@ -1,1 +1,6 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Freehand&display=swap');
+
+.khmer-font {
+ font-family: "Dangrek", sans-serif;
+}
